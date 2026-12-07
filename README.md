@@ -1,5 +1,5 @@
 # ISM2411 Capstone – Small-Business Loan Portfolio
-[![Video walkthrough](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Video walkthrough]https://youtu.be/NyfhtbodyuY
 
 Analysis of 4,960 small-business loans at a Florida community bank, looking at default risk by credit score and interest rate, and profit by region.
 
